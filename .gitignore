@@ -1,0 +1,14 @@
+target/
+bin/
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+.springBeans
+.sts4-cache
+*.class
+*.log
+*.rar
+*.zip
+subir_a_github.bat
